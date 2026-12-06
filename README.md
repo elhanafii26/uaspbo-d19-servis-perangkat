@@ -1,5 +1,7 @@
 # Smart Device Repair and Maintenance System (Tema D19)
 
+**Kelompok 3** | UAS Pemrograman Berorientasi Objek
+
 Aplikasi desktop berorientasi objek untuk mengelola jasa servis perangkat elektronik, dari penerimaan perangkat sampai selesai: pemeriksaan, estimasi biaya, suku cadang, penugasan teknisi, status perbaikan, dan garansi.
 
 Proyek UAS Pemrograman Berorientasi Objek (OOA, OOD, OOP) dengan bahasa Java, tampilan Java Swing, dan penyimpanan MySQL (JDBC).
