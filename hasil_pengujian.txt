@@ -1,0 +1,16 @@
+=== PENGUJIAN SMART DEVICE REPAIR AND MAINTENANCE SYSTEM ===
+UJI-01  Buat tiket: status DITERIMA dan teknisi ditugaskan                     LOLOS
+UJI-02  Penugasan memilih teknisi beban terkecil (keahlian cocok jadi pemutus seri) LOLOS
+UJI-03  Semua teknisi penuh (9 servis): tiket ke-10 masuk antrean              LOLOS
+UJI-04  Keluhan kosong ditolak (IllegalArgumentException)                      LOLOS
+UJI-05  Polymorphism: biaya jasa Laptop, Smartphone, Televisi 43 inci          LOLOS
+UJI-06  Periksa + pakai suku cadang: stok berkurang, estimasi Rp800.000, status MENUNGGU_PERSETUJUAN LOLOS
+UJI-07  Stok kurang: StokTidakCukupException dan status MENUNGGU_SUKU_CADANG   LOLOS
+UJI-08  Estimasi ditolak: tiket DIBATALKAN, stok kembali, teknisi bebas        LOLOS
+UJI-09  Alur lengkap: setuju, selesai, bayar, garansi 30 hari, diambil         LOLOS
+UJI-10  Transisi status tidak valid (DITERIMA ke SELESAI) ditolak              LOLOS
+UJI-11  Klaim garansi valid: tiket baru, biaya jasa Rp0, status DITERIMA       LOLOS
+UJI-12  Klaim garansi kedaluwarsa: GaransiKedaluwarsaException                 LOLOS
+UJI-13  Klaim garansi dengan kerusakan berbeda ditolak                         LOLOS
+-------------------------------------------------------------
+TOTAL: 13 skenario | LOLOS: 13 | GAGAL: 0
